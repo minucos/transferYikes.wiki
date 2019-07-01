@@ -2,7 +2,7 @@ Welcome to the TransferYikes wiki!
 
 # TransferYikes Design Documents
 
-[Straya Live Demo!](https://straya.herokuapp.com/#/)
+[TransferYikes Live Demo! - coming soon]()
 
 + [MVP List](https://github.com/minucos/transferYikes/wiki/mvp-List)
 + [Database Schema](https://github.com/minucos/Straya/wiki/schema)
