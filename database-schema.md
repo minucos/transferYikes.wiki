@@ -8,7 +8,7 @@
 | `fname` | string | not null, indexed |
 | `lname` | string | not null, indexed |
 | `password_digest` | string | not null |
-| `session_token` | string | not null, indexed |
+| `session_token` | string | not null, unique, indexed |
 
 + Users have many accounts, and transactions
 + Users have one wallet
