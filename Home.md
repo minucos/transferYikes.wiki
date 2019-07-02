@@ -6,6 +6,6 @@ Welcome to the TransferYikes wiki!
 
 + [MVP List](https://github.com/minucos/transferYikes/wiki/mvp-List)
 + [Database Schema](https://github.com/minucos/transferYikes/wiki/database-schema)
-+ [Sample State]()
-+ [Frontend Routes and Components]()
-+ [Backend Routes]()
++ [Sample State](https://github.com/minucos/transferYikes/wiki/sample-state)
++ [Frontend Routes and Components](https://github.com/minucos/transferYikes/wiki/frontend-routes)
++ [Backend Routes](https://github.com/minucos/transferYikes/wiki/backend-routes)
