@@ -75,43 +75,19 @@
     transactions: {
       1: {
          id: 1
-         authorId: 
-         routeId: 
-         workoutId: 
-      },
-      2: {
-         id: 2
-         authorId: 
-         routeId: 
-         workoutId: 
-      },
-      3: {
-         id: 3
-         authorId: 
-         routeId: 
-         workoutId: 
-      }
-    },
-    friends: {
-      1: {
-         id: 1,
-         userId: 1
-         friendId: 2 
-      },
-      2: {
-         id: 1,
-         userId: 3
-         friendId: 1 
-      },
-      3: {
-         id: 1,
-         userId: 2
-         friendId: 1 
+         name: "phone bill"
+         description: "it wasn't really an emergency"
+         amount: 600.00
+         fromCurrencyId: "USD"
+         toCurrencyId: "AUD"
+         senderId: 1
+         receiverId: 2 
       }
     }
   },
   ui: {
-
+    transactions: { sortBy: "dateASC" },
+    currencies: { sortBy: "ord" }
   },
   errors: {
     login: ["Invalid email or password"],  
