@@ -27,7 +27,7 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `type` | float | not null, unique |
+| `currency_type` | float | not null, unique |
 | `balance` | float | not null |
 
 * Currencies belong to a wallet
