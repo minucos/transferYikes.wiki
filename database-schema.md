@@ -31,16 +31,8 @@
 | `balance` | float | not null |
 | `ord` | integer | not null |
 
-* Currencies have many wallets and transactions
-
-## `wallets_currencies`
-| column name | data type | details |
-|---|---|---|
-| `id` | integer | not null, primary key |
-| `wallet_id` | integer | not null, foreign key |
-| `currency_id` | integer | not null, foreign key |
-
-* belongs to wallet and currency
+* Currencies belong to a wallet
+* Currencies have many transactions
 
 ## `transactions`
 | column name | data type | details |
