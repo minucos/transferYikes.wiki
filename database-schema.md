@@ -29,7 +29,6 @@
 | `id` | integer | not null, primary key |
 | `type` | float | not null, unique |
 | `balance` | float | not null |
-| `ord` | integer | not null |
 
 * Currencies belong to a wallet
 * Currencies have many transactions
